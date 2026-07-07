@@ -1,0 +1,20 @@
+body{
+  background-color: ligntblue;
+  padding:20px;
+}
+
+.card{
+  background-color: white;
+  padding:20px;
+  margin:15px 0;
+  border-radius:10px;
+  box-shadow:0 
+}
+
+button{
+  cursor:pointer;
+  background-color: blue;
+  color:white;
+  font-size:20px;
+  padding:10px 15px;
+}
